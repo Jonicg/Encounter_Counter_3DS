@@ -1,0 +1,24 @@
+# Archivos que se generan al compilar (no se suben)
+build/
+Build/
+*.o
+*.d
+*.elf
+*.map
+*.lst
+*.3dsx
+*.3gx
+*.cia
+*.smdh
+*.t3x
+*.bnr
+*.icn
+
+# Iconos de Pokemon: cada usuario pone los suyos en la SD, no se distribuyen
+pokemon_iconos/
+iconos_listos/
+
+# Editor y pruebas locales
+.vscode/
+Testeo/
+*.zip

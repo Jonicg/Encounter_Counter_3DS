@@ -1,0 +1,85 @@
+CRÉDITOS Y LICENCIAS - Encounter Counter
+=========================================
+
+Creado por JCG (2026).
+Proyecto de fans, gratuito y sin ánimo de lucro, en dos partes:
+  - Plugin (.3gx) para Pokémon Omega Ruby (Luma3DS)
+  - App homebrew (.3dsx / .cia) para consultar el historial de cazas
+
+Licencia del código de este proyecto: GPL-3.0 (ver LICENSE).
+
+-----------------------------------------------------------------------
+1. PLUGIN (no se redistribuye código de terceros en este repositorio)
+-----------------------------------------------------------------------
+- CTRPluginFramework - Nanquitas
+  Framework sobre el que se construye el plugin.
+
+- CTRPluginFramework-BlankTemplate - PabloMK7 (fork de Nanquitas)
+  https://github.com/PabloMK7/CTRPluginFramework-BlankTemplate
+  Plantilla necesaria para compilar el plugin. No se incluye aquí:
+  el usuario la descarga y copia main.cpp encima.
+
+- Gen6CTRPFrameworkOverhauled - samaBR85 (GPL-3.0)
+  https://github.com/samaBR85/Gen6CTRPFrameworkOverhauled
+  Se usó como referencia para localizar las direcciones de memoria del
+  juego y distinguir los combates de entrenador (amistad 255).
+
+- Estructura de datos PK6: documentación de la comunidad (PKHeX y
+  Project Pokémon).
+
+-----------------------------------------------------------------------
+2. APP HOMEBREW
+-----------------------------------------------------------------------
+- devkitPro, libctru, citro2d, citro3d y tex3ds - devkitPro y colaboradores
+  https://devkitpro.org
+  El Makefile parte de las plantillas de 3ds-examples (dominio público):
+  https://github.com/devkitPro/3ds-examples
+
+- bannertool - Steveice10
+  https://github.com/Steveice10/bannertool
+
+- makerom - Project_CTR (3DSGuy, applestash, Jakcron) - licencia MIT
+  https://github.com/3DSGuy/Project_CTR
+
+-----------------------------------------------------------------------
+3. SISTEMA
+-----------------------------------------------------------------------
+- Luma3DS - LumaTeam
+  CFW y sistema de plugins .3gx.
+  https://github.com/LumaTeam/Luma3DS
+
+-----------------------------------------------------------------------
+4. FUENTE TIPOGRÁFICA
+-----------------------------------------------------------------------
+- "Early GameBoy" por LDEJRuff (FontStruct, 2012)
+  Licencia: Creative Commons Atribución-CompartirIgual 3.0 (CC BY-SA 3.0)
+  https://creativecommons.org/licenses/by-sa/3.0/
+  gfx/fuente.png es una versión en mapa de bits derivada de esa fuente y
+  se comparte con la misma licencia. Esta licencia afecta solo a ese
+  archivo, no al resto del proyecto.
+
+-----------------------------------------------------------------------
+5. AUDIO
+-----------------------------------------------------------------------
+- Sonido del banner (audio.wav): creación propia de JCG, hecha con BeepBox.
+(No funciona)
+
+-----------------------------------------------------------------------
+6. ICONOS DE POKÉMON (no incluidos)
+-----------------------------------------------------------------------
+- PokéSprite - msikma (licencia MIT para el trabajo de sus autores)
+  https://github.com/msikma/pokesprite
+  Los iconos no se distribuyen con este proyecto: cada usuario los añade
+  en sd:/pokemon_iconos/. Los sprites siguen siendo propiedad de sus
+  dueños originales.
+
+-----------------------------------------------------------------------
+7. AVISO LEGAL
+-----------------------------------------------------------------------
+Pokémon y los nombres de Pokémon y personajes son marcas registradas de
+Nintendo, Creatures Inc. y GAME FREAK inc. Este proyecto es un trabajo de
+fans sin ánimo de lucro y no está afiliado, patrocinado ni respaldado por
+ninguna de estas compañías.
+
+Este software se ofrece "tal cual", sin garantía alguna. Úsalo bajo tu
+propia responsabilidad.
